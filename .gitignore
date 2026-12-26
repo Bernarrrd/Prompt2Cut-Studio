@@ -1,0 +1,15 @@
+# 严禁上传真实 API 密钥
+.env
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE 与系统垃圾文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
